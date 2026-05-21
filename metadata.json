@@ -1,0 +1,6 @@
+{
+  "name": "DAVIS Assistant",
+  "description": "Dynamic AI Virtual Intelligence System (DAVIS) - Personal AI assistant with voice, commands, and device simulations.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
